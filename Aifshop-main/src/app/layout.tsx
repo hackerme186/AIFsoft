@@ -1,0 +1,15 @@
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "AIFShop",
+  description: "AI-Powered Jewelry Shopping",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="vi" suppressHydrationWarning>
+      <body className="text-brand-dark antialiased" suppressHydrationWarning>{children}</body>
+    </html>
+  );
+}
